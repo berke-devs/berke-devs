@@ -33,5 +33,6 @@
 ### Projeler
 
 - **[Hasta Takip](https://github.com/berke-devs/hasta-takip):** Çalışanların periyodik muayenelerini izleyen masaüstü uygulaması ve sunucusu (C#, Avalonia, SQLite)
+- **[Arıza Yönetim](https://github.com/berke-devs/ariza-yonetim):** Bakım ekibi için web tabanlı arıza, periyodik bakım, forklift, satın alma ve sözleşme takibi (PHP, MySQL, AdminLTE)
 
 Diğer programlarım şirket içinde kullanıldığı için gizli depolarda duruyor.
